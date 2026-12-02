@@ -4,10 +4,10 @@
   "codeowners": [],
   "config_flow": true,
   "dependencies": ["application_credentials"],
-  "documentation": "https://github.com/CHANGE_ME/hue_cloud_ha",
+  "documentation": "https://github.com/KaZeGear5/hue_cloud_ha",
   "integration_type": "hub",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/CHANGE_ME/hue_cloud_ha/issues",
+  "issue_tracker": "https://github.com/KaZeGear5/hue_cloud_ha/issues",
   "requirements": [],
   "version": "1.0.0"
 }
