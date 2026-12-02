@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "pick_implementation": { "title": "Connexion à Philips Hue" }
+    },
+    "abort": {
+      "already_configured": "Ce pont Hue est déjà configuré.",
+      "cannot_connect": "Impossible d'enregistrer Home Assistant sur le pont Hue.",
+      "authorize_url_timeout": "Délai dépassé lors de la création de l'URL d'autorisation.",
+      "missing_configuration": "Ajoutez d'abord vos identifiants d'application (Paramètres > Appareils et services > Identifiants d'application).",
+      "no_url_available": "Aucune URL disponible.",
+      "oauth_error": "Réponse de jeton invalide.",
+      "oauth_failed": "Erreur lors de l'obtention du jeton.",
+      "oauth_timeout": "Délai dépassé lors de l'obtention du jeton.",
+      "oauth_unauthorized": "Erreur d'autorisation OAuth.",
+      "user_rejected_authorize": "Autorisation refusée."
+    },
+    "create_entry": { "default": "Connexion réussie." }
+  }
+}
