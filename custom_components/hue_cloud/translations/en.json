@@ -1,0 +1,24 @@
+{
+  "config": {
+    "step": {
+      "pick_implementation": {
+        "title": "Connect to Philips Hue"
+      }
+    },
+    "abort": {
+      "already_configured": "This Hue bridge is already configured.",
+      "cannot_connect": "Could not register Home Assistant on the Hue bridge.",
+      "missing_configuration": "Add your application credentials first (Settings > Devices & services > Application credentials).",
+      "oauth_error": "Invalid token response.",
+      "oauth_failed": "Error while obtaining the token.",
+      "oauth_timeout": "Timed out while obtaining the token.",
+      "oauth_unauthorized": "OAuth authorization error.",
+      "user_rejected_authorize": "Authorization rejected.",
+      "authorize_url_timeout": "Timeout generating authorize URL.",
+      "no_url_available": "No URL available."
+    },
+    "create_entry": {
+      "default": "Successfully connected."
+    }
+  }
+}
